@@ -1,0 +1,107 @@
+{
+  "schema": "cipherext-tkinter-e2e-v1",
+  "timestamp_utc": "2026-12-01T14:59:13.098167+00:00",
+  "status": "PASS",
+  "operations": [
+    {
+      "operation": "Tkinter encrypt",
+      "status": "PASS",
+      "last_result": {
+        "operation": "encrypt",
+        "source_bytes": 311296,
+        "output_bytes": 311370,
+        "output_sha256": "d4e8b0876e785f0863ad4d19b618093bbb918dc090505787b277752cf14de15c",
+        "algorithm": "AES-256-GCM",
+        "kdf": "Argon2id"
+      }
+    },
+    {
+      "operation": "Tkinter decrypt",
+      "status": "PASS",
+      "last_result": {
+        "operation": "decrypt",
+        "output_bytes": 311296,
+        "output_sha256": "59844830734fadfd9cc091331e605772154583e77dedca8e5952d485d9e20ee7",
+        "algorithm": "AES-256-GCM"
+      }
+    },
+    {
+      "operation": "Tkinter pack directory",
+      "status": "PASS",
+      "last_result": {
+        "operation": "pack",
+        "members": 4,
+        "source_bytes": 85537,
+        "output_bytes": 66736,
+        "output_sha256": "0421c58c53104dbe26721852c0725bd9512fb4ad53b17b7719830aa1d2e1e6ff",
+        "format": "deterministic-tar-xz"
+      }
+    },
+    {
+      "operation": "Tkinter unpack directory",
+      "status": "PASS",
+      "last_result": {
+        "operation": "unpack",
+        "members": 4,
+        "output_bytes": 85537,
+        "output_root": "Z:\\0\\.remote-work\\gui-artifacts-final\\unpacked",
+        "archive_sha256": "0421c58c53104dbe26721852c0725bd9512fb4ad53b17b7719830aa1d2e1e6ff"
+      }
+    },
+    {
+      "operation": "Tkinter generate Ed25519 key pair",
+      "status": "PASS",
+      "last_result": {
+        "public_key": "Z:\\0\\.remote-work\\gui-artifacts-final\\ed25519-public.cepub",
+        "fingerprint": "SHA256:YBnjt_LBo-56wNNnICfV1_8aIRBQKSiUe4tpfEjP9tE",
+        "private_key_encrypted": true
+      }
+    },
+    {
+      "operation": "Tkinter sign",
+      "status": "PASS",
+      "last_result": {
+        "operation": "sign",
+        "file": "Z:\\0\\.remote-work\\gui-artifacts-final\\gui-input.txt",
+        "sha256": "59844830734fadfd9cc091331e605772154583e77dedca8e5952d485d9e20ee7",
+        "fingerprint": "SHA256:YBnjt_LBo-56wNNnICfV1_8aIRBQKSiUe4tpfEjP9tE",
+        "signature_file": "Z:\\0\\.remote-work\\gui-artifacts-final\\gui-input.txt.cesig.json"
+      }
+    },
+    {
+      "operation": "Tkinter verify",
+      "status": "PASS",
+      "last_result": {
+        "valid": true,
+        "file": "Z:\\0\\.remote-work\\gui-artifacts-final\\gui-input.txt",
+        "sha256": "59844830734fadfd9cc091331e605772154583e77dedca8e5952d485d9e20ee7",
+        "fingerprint": "SHA256:YBnjt_LBo-56wNNnICfV1_8aIRBQKSiUe4tpfEjP9tE"
+      }
+    },
+    {
+      "operation": "Tkinter native algorithm self-test",
+      "status": "PASS",
+      "last_result": {
+        "passed": true,
+        "failure_source_line": 0,
+        "suite": "AutoTestAlgorithms",
+        "includes": [
+          "AES",
+          "ARIA",
+          "SM4",
+          "XTS",
+          "PBKDF2"
+        ]
+      }
+    }
+  ],
+  "source_sha256": "59844830734fadfd9cc091331e605772154583e77dedca8e5952d485d9e20ee7",
+  "restored_sha256": "59844830734fadfd9cc091331e605772154583e77dedca8e5952d485d9e20ee7",
+  "screenshots": [
+    "tkinter-native-self-test.png",
+    "tkinter-pack-roundtrip.png",
+    "tkinter-sign-verified.png",
+    "tkinter-vault-roundtrip.png"
+  ],
+  "passwords_recorded": false
+}

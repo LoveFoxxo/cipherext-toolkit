@@ -1,0 +1,387 @@
+{
+  "credentials_recorded": false,
+  "environment": {
+    "cpu_count": 16,
+    "cryptography": "47.0.0",
+    "cryptography_openssl": "OpenSSL 4.0.0 14 Apr 2026",
+    "machine": "AMD64",
+    "os": "Windows-11-10.0.22631-SP0",
+    "python": "3.12.16 (main, Nov 24 2026, 16:59:49) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "operations": [
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\encrypted\\empty.bin.cevt",
+      "elapsed_ms": 85.6,
+      "operation": "encrypt",
+      "result": {
+        "algorithm": "AES-256-GCM",
+        "kdf": "Argon2id",
+        "operation": "encrypt",
+        "output_bytes": 74,
+        "output_sha256": "1276b3b1d0236246d0a0c6a8dd5810ed76a41197e06436bf3105e98d12d572df",
+        "source_bytes": 0
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\inputs\\empty.bin",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:38.173700+00:00",
+      "tool": "cxvault"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\restored\\empty.bin",
+      "elapsed_ms": 47.88,
+      "operation": "decrypt",
+      "result": {
+        "algorithm": "AES-256-GCM",
+        "operation": "decrypt",
+        "output_bytes": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\encrypted\\empty.bin.cevt",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:38.259826+00:00",
+      "tool": "cxvault"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\encrypted\\repetitive.bin.cevt",
+      "elapsed_ms": 49.392,
+      "operation": "encrypt",
+      "result": {
+        "algorithm": "AES-256-GCM",
+        "kdf": "Argon2id",
+        "operation": "encrypt",
+        "output_bytes": 2228298,
+        "output_sha256": "9ce6ad424fa0ec441209317aed95f2898e4efa3ae8d5ab28935bd49fd738ceee",
+        "source_bytes": 2228224
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\inputs\\repetitive.bin",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:38.308844+00:00",
+      "tool": "cxvault"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\restored\\repetitive.bin",
+      "elapsed_ms": 47.983,
+      "operation": "decrypt",
+      "result": {
+        "algorithm": "AES-256-GCM",
+        "operation": "decrypt",
+        "output_bytes": 2228224,
+        "output_sha256": "c7199f1bbfe105fb16a202b35cb0140ee5075822328628b8e4fe840137ab86d1"
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\encrypted\\repetitive.bin.cevt",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:38.357964+00:00",
+      "tool": "cxvault"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\encrypted\\random-cross-chunk.bin.cevt",
+      "elapsed_ms": 54.827,
+      "operation": "encrypt",
+      "result": {
+        "algorithm": "AES-256-GCM",
+        "kdf": "Argon2id",
+        "operation": "encrypt",
+        "output_bytes": 5243093,
+        "output_sha256": "35848d65fc4cd0a21295137131b1f44be4f430d189700060adac416ce30946d4",
+        "source_bytes": 5243003
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\inputs\\random-cross-chunk.bin",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:38.411555+00:00",
+      "tool": "cxvault"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\restored\\random-cross-chunk.bin",
+      "elapsed_ms": 54.134,
+      "operation": "decrypt",
+      "result": {
+        "algorithm": "AES-256-GCM",
+        "operation": "decrypt",
+        "output_bytes": 5243003,
+        "output_sha256": "6a620d9229c06730436703544806576ab09cdca97995d992d3721e352e385a17"
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\encrypted\\random-cross-chunk.bin.cevt",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:38.466195+00:00",
+      "tool": "cxvault"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\encrypted\\binary-cross-chunk.bin.cevt",
+      "elapsed_ms": 60.129,
+      "operation": "encrypt",
+      "result": {
+        "algorithm": "AES-256-GCM",
+        "kdf": "Argon2id",
+        "operation": "encrypt",
+        "output_bytes": 8388718,
+        "output_sha256": "f7a8acd4fef46a1cef521582af96e55b80483d15b03d27ac4744a3bde5c40eb3",
+        "source_bytes": 8388612
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\inputs\\binary-cross-chunk.bin",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:38.531702+00:00",
+      "tool": "cxvault"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\restored\\binary-cross-chunk.bin",
+      "elapsed_ms": 60.015,
+      "operation": "decrypt",
+      "result": {
+        "algorithm": "AES-256-GCM",
+        "operation": "decrypt",
+        "output_bytes": 8388612,
+        "output_sha256": "a4e707bef41bebf3d1c08f710ec665fd1587fd4edc666e6d320a07075ad8540f"
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\encrypted\\binary-cross-chunk.bin.cevt",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:38.591827+00:00",
+      "tool": "cxvault"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\negative\\must-not-exist.bin",
+      "elapsed_ms": 47.692,
+      "error_type": "CipherExtError",
+      "operation": "reject_tampered",
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\negative\\tampered.cevt",
+      "status": "PASS_EXPECTED_REJECTION",
+      "timestamp_utc": "2026-12-01T14:42:38.669483+00:00",
+      "tool": "cxvault"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\keys\\random.cekey",
+      "elapsed_ms": 0.475,
+      "operation": "keygen",
+      "result": {
+        "key_bytes": 32,
+        "key_file": "Z:\\0\\.remote-work\\experiment-artifacts\\keys\\random.cekey"
+      },
+      "source": null,
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:38.717495+00:00",
+      "tool": "cxvault"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\encrypted\\key-mode.cevt",
+      "elapsed_ms": 11.117,
+      "operation": "encrypt_key_file",
+      "result": {
+        "algorithm": "AES-256-GCM",
+        "kdf": "CEKEY1",
+        "operation": "encrypt",
+        "output_bytes": 5243093,
+        "output_sha256": "ed06c6d8ccbf40b8baf64722d9a754e0f3ea6064d65e21ae120d7afd6763a86e",
+        "source_bytes": 5243003
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\inputs\\random-cross-chunk.bin",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:38.717995+00:00",
+      "tool": "cxvault"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\restored\\key-mode.bin",
+      "elapsed_ms": 12.02,
+      "operation": "decrypt_key_file",
+      "result": {
+        "algorithm": "AES-256-GCM",
+        "operation": "decrypt",
+        "output_bytes": 5243003,
+        "output_sha256": "6a620d9229c06730436703544806576ab09cdca97995d992d3721e352e385a17"
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\encrypted\\key-mode.cevt",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:38.729498+00:00",
+      "tool": "cxvault"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\archives\\dataset-1.tar.xz",
+      "elapsed_ms": 173.727,
+      "operation": "pack_first",
+      "result": {
+        "format": "deterministic-tar-xz",
+        "members": 5,
+        "operation": "pack",
+        "output_bytes": 1050064,
+        "output_sha256": "c68aab68a601585806a335c7572cecaf493e1856d8a5f085018cfbf4672d1d6f",
+        "source_bytes": 1108593
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\dataset",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:38.751597+00:00",
+      "tool": "cxpack"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\archives\\dataset-2.tar.xz",
+      "elapsed_ms": 160.069,
+      "operation": "pack_second",
+      "result": {
+        "format": "deterministic-tar-xz",
+        "members": 5,
+        "operation": "pack",
+        "output_bytes": 1050064,
+        "output_sha256": "c68aab68a601585806a335c7572cecaf493e1856d8a5f085018cfbf4672d1d6f",
+        "source_bytes": 1108593
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\dataset",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:38.925259+00:00",
+      "tool": "cxpack"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\unpacked",
+      "elapsed_ms": 10.142,
+      "operation": "unpack",
+      "result": {
+        "archive_sha256": "c68aab68a601585806a335c7572cecaf493e1856d8a5f085018cfbf4672d1d6f",
+        "members": 5,
+        "operation": "unpack",
+        "output_bytes": 1108593,
+        "output_root": "Z:\\0\\.remote-work\\experiment-artifacts\\unpacked"
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\archives\\dataset-1.tar.xz",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:39.088042+00:00",
+      "tool": "cxpack"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\keys\\ed25519-private.pem",
+      "elapsed_ms": 23.894,
+      "operation": "keygen",
+      "result": {
+        "fingerprint": "SHA256:G5IKI0JscBGyiVHGYf2bNbMAa7jcNRL2F1GzZnifjIA",
+        "private_key_encrypted": true,
+        "public_key": "Z:\\0\\.remote-work\\experiment-artifacts\\keys\\ed25519-public.cepub"
+      },
+      "source": null,
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:39.104551+00:00",
+      "tool": "cxsign"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\signatures\\random-cross-chunk.bin.cesig.json",
+      "elapsed_ms": 15.093,
+      "operation": "sign",
+      "result": {
+        "file": "Z:\\0\\.remote-work\\experiment-artifacts\\inputs\\random-cross-chunk.bin",
+        "fingerprint": "SHA256:G5IKI0JscBGyiVHGYf2bNbMAa7jcNRL2F1GzZnifjIA",
+        "operation": "sign",
+        "sha256": "6a620d9229c06730436703544806576ab09cdca97995d992d3721e352e385a17",
+        "signature_file": "Z:\\0\\.remote-work\\experiment-artifacts\\signatures\\random-cross-chunk.bin.cesig.json"
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\inputs\\random-cross-chunk.bin",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:39.128553+00:00",
+      "tool": "cxsign"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\signatures\\random-cross-chunk.bin.cesig.json",
+      "elapsed_ms": 4.831,
+      "operation": "verify",
+      "result": {
+        "file": "Z:\\0\\.remote-work\\experiment-artifacts\\inputs\\random-cross-chunk.bin",
+        "fingerprint": "SHA256:G5IKI0JscBGyiVHGYf2bNbMAa7jcNRL2F1GzZnifjIA",
+        "sha256": "6a620d9229c06730436703544806576ab09cdca97995d992d3721e352e385a17",
+        "valid": true
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\inputs\\random-cross-chunk.bin",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:39.143620+00:00",
+      "tool": "cxsign"
+    },
+    {
+      "destination": "Z:\\0\\.remote-work\\experiment-artifacts\\signatures\\random-cross-chunk.bin.cesig.json",
+      "elapsed_ms": 4.574,
+      "operation": "verify_changed_file",
+      "result": {
+        "fingerprint": "SHA256:G5IKI0JscBGyiVHGYf2bNbMAa7jcNRL2F1GzZnifjIA",
+        "reason": "File name, size or SHA-256 does not match",
+        "valid": false
+      },
+      "source": "Z:\\0\\.remote-work\\experiment-artifacts\\negative\\changed.bin",
+      "status": "PASS",
+      "timestamp_utc": "2026-12-01T14:42:39.150182+00:00",
+      "tool": "cxsign"
+    }
+  ],
+  "records": [
+    {
+      "case": "empty.bin",
+      "decrypt_ms": 47.88,
+      "encrypt_ms": 85.6,
+      "encrypted_bytes": 74,
+      "encrypted_sha256": "1276b3b1d0236246d0a0c6a8dd5810ed76a41197e06436bf3105e98d12d572df",
+      "restored_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "round_trip": true,
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "case": "repetitive.bin",
+      "decrypt_ms": 47.983,
+      "encrypt_ms": 49.392,
+      "encrypted_bytes": 2228298,
+      "encrypted_sha256": "9ce6ad424fa0ec441209317aed95f2898e4efa3ae8d5ab28935bd49fd738ceee",
+      "restored_sha256": "c7199f1bbfe105fb16a202b35cb0140ee5075822328628b8e4fe840137ab86d1",
+      "round_trip": true,
+      "source_bytes": 2228224,
+      "source_sha256": "c7199f1bbfe105fb16a202b35cb0140ee5075822328628b8e4fe840137ab86d1"
+    },
+    {
+      "case": "random-cross-chunk.bin",
+      "decrypt_ms": 54.134,
+      "encrypt_ms": 54.827,
+      "encrypted_bytes": 5243093,
+      "encrypted_sha256": "35848d65fc4cd0a21295137131b1f44be4f430d189700060adac416ce30946d4",
+      "restored_sha256": "6a620d9229c06730436703544806576ab09cdca97995d992d3721e352e385a17",
+      "round_trip": true,
+      "source_bytes": 5243003,
+      "source_sha256": "6a620d9229c06730436703544806576ab09cdca97995d992d3721e352e385a17"
+    },
+    {
+      "case": "binary-cross-chunk.bin",
+      "decrypt_ms": 60.015,
+      "encrypt_ms": 60.129,
+      "encrypted_bytes": 8388718,
+      "encrypted_sha256": "f7a8acd4fef46a1cef521582af96e55b80483d15b03d27ac4744a3bde5c40eb3",
+      "restored_sha256": "a4e707bef41bebf3d1c08f710ec665fd1587fd4edc666e6d320a07075ad8540f",
+      "round_trip": true,
+      "source_bytes": 8388612,
+      "source_sha256": "a4e707bef41bebf3d1c08f710ec665fd1587fd4edc666e6d320a07075ad8540f"
+    },
+    {
+      "archive_1_sha256": "c68aab68a601585806a335c7572cecaf493e1856d8a5f085018cfbf4672d1d6f",
+      "archive_2_sha256": "c68aab68a601585806a335c7572cecaf493e1856d8a5f085018cfbf4672d1d6f",
+      "archive_bytes": 1050064,
+      "case": "deterministic-directory",
+      "deterministic": true,
+      "restored_files": {
+        "alpha.txt": "1be186f65c6d65bbb68af9d1ab3ea7337562f8e55442e3670ca245b37152fd4f",
+        "nested/beta.bin": "acbc2120eae5fcfea2175d98ba1bb4e67845c111781917effacbb07ffb2a9158",
+        "nested/empty.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_trip": true,
+      "source_files": {
+        "alpha.txt": "1be186f65c6d65bbb68af9d1ab3ea7337562f8e55442e3670ca245b37152fd4f",
+        "nested/beta.bin": "acbc2120eae5fcfea2175d98ba1bb4e67845c111781917effacbb07ffb2a9158",
+        "nested/empty.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "case": "ed25519-signature",
+      "public_key_fingerprint": "SHA256:G5IKI0JscBGyiVHGYf2bNbMAa7jcNRL2F1GzZnifjIA",
+      "source_sha256": "6a620d9229c06730436703544806576ab09cdca97995d992d3721e352e385a17",
+      "valid_changed_file": false,
+      "valid_original": true
+    }
+  ],
+  "schema": "cipherext-experiment-v1",
+  "scope_note": "Functional and timing observations on this host only; not a security proof or OpenSSL equivalence claim.",
+  "timestamp_utc": "2026-12-01T14:42:39.155206+00:00",
+  "vault_policy": {
+    "chunk_bytes": 4194304,
+    "cipher": "AES-256-GCM",
+    "kdf": "Argon2id",
+    "lanes": 4,
+    "memory_kib": 65536,
+    "time_cost": 3
+  }
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cipherext-toolkit"
+version = "0.1.0"
+description = "Auditable file encryption, safe compression and Ed25519 signing tools"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "Apache-2.0"}
+dependencies = ["cryptography>=43"]
+
+[project.scripts]
+cxvault = "cipherext.vault:main"
+cxpack = "cipherext.pack:main"
+cxsign = "cipherext.sign:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
